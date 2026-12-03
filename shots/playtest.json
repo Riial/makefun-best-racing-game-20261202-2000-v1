@@ -1,0 +1,222 @@
+{
+ "console_errors": [],
+ "race": {
+  "keyboardMoved": true,
+  "finishedAll": true,
+  "simSeconds": 123.7,
+  "playerPosition": 6,
+  "playerLapTimes": [
+   42,
+   40.17,
+   39.85
+  ],
+  "playerBestLap": 39.85,
+  "gateUses": {
+   "YOU": 0,
+   "VOLKOV": 3,
+   "MARLOWE": 1,
+   "LINDQVIST": 0,
+   "OKAFOR": 2,
+   "TANAKA": 3,
+   "DUARTE": 5,
+   "HADDAD": 1
+  },
+  "gateBlocked": {
+   "YOU": 0,
+   "VOLKOV": 2,
+   "MARLOWE": 1,
+   "LINDQVIST": 1,
+   "OKAFOR": 2,
+   "TANAKA": 2,
+   "DUARTE": 3,
+   "HADDAD": 0
+  },
+  "gateDebug": {
+   "YOU": {
+    "zone": 1477,
+    "bandOpen": 0,
+    "bandClosed": 0,
+    "zoneOpen": 633
+   },
+   "VOLKOV": {
+    "zone": 1456,
+    "bandOpen": 101,
+    "bandClosed": 3,
+    "zoneOpen": 598
+   },
+   "MARLOWE": {
+    "zone": 1459,
+    "bandOpen": 42,
+    "bandClosed": 2,
+    "zoneOpen": 592
+   },
+   "LINDQVIST": {
+    "zone": 1477,
+    "bandOpen": 0,
+    "bandClosed": 1,
+    "zoneOpen": 593
+   },
+   "OKAFOR": {
+    "zone": 1445,
+    "bandOpen": 88,
+    "bandClosed": 3,
+    "zoneOpen": 548
+   },
+   "TANAKA": {
+    "zone": 1423,
+    "bandOpen": 134,
+    "bandClosed": 4,
+    "zoneOpen": 519
+   },
+   "DUARTE": {
+    "zone": 1396,
+    "bandOpen": 210,
+    "bandClosed": 6,
+    "zoneOpen": 489
+   },
+   "HADDAD": {
+    "zone": 1476,
+    "bandOpen": 45,
+    "bandClosed": 0,
+    "zoneOpen": 517
+   }
+  },
+  "standings": [
+   "DUARTE",
+   "TANAKA",
+   "MARLOWE",
+   "OKAFOR",
+   "LINDQVIST",
+   "YOU",
+   "VOLKOV",
+   "HADDAD"
+  ],
+  "trackLength": 1196,
+  "corners": 9,
+  "errors": []
+ },
+ "keyboard": {
+  "wAccelerates": true,
+  "speedKmh": 112,
+  "movedMetres": 72.6,
+  "leftSteersLeft": true,
+  "latDelta": -2.5,
+  "spaceDrifts": true,
+  "driftAmount": 0.51
+ },
+ "scenes": {
+  "cover": {
+   "scene": "cover",
+   "ok": true,
+   "steps": 6517,
+   "note": "P2 gap 0.18s, Gate 4 in 268m",
+   "position": 2,
+   "lap": 3,
+   "time": 105.4,
+   "speedKmh": 128,
+   "gateUses": 2,
+   "lapTimes": [
+    40.33,
+    40.52
+   ],
+   "standings": [
+    "TANAKA",
+    "YOU",
+    "DUARTE",
+    "OKAFOR",
+    "VOLKOV",
+    "MARLOWE",
+    "HADDAD",
+    "LINDQVIST"
+   ]
+  },
+  "grid": {
+   "scene": "grid",
+   "ok": true,
+   "steps": 219,
+   "note": "grid at green light",
+   "position": 1,
+   "lap": 1,
+   "time": 0.43,
+   "speedKmh": 22,
+   "gateUses": 0,
+   "lapTimes": [],
+   "standings": [
+    "YOU",
+    "VOLKOV",
+    "MARLOWE",
+    "LINDQVIST",
+    "OKAFOR",
+    "TANAKA",
+    "DUARTE",
+    "HADDAD"
+   ]
+  },
+  "duel": {
+   "scene": "duel",
+   "ok": true,
+   "steps": 1722,
+   "note": "duel at gate mouth, t=25.5s P8",
+   "position": 8,
+   "lap": 1,
+   "time": 25.48,
+   "speedKmh": 114,
+   "gateUses": 0,
+   "lapTimes": [],
+   "standings": [
+    "DUARTE",
+    "TANAKA",
+    "HADDAD",
+    "OKAFOR",
+    "LINDQVIST",
+    "MARLOWE",
+    "VOLKOV",
+    "YOU"
+   ]
+  },
+  "finish": {
+   "scene": "finish",
+   "ok": true,
+   "steps": 7564,
+   "note": "player P6 at 122.8s",
+   "position": 6,
+   "lap": 4,
+   "time": 122.85,
+   "speedKmh": 130,
+   "gateUses": 0,
+   "lapTimes": [
+    41.95,
+    40.02,
+    40.22
+   ],
+   "standings": [
+    "DUARTE",
+    "TANAKA",
+    "MARLOWE",
+    "OKAFOR",
+    "LINDQVIST",
+    "YOU",
+    "VOLKOV",
+    "HADDAD"
+   ]
+  }
+ },
+ "entry_shots": [
+  [
+   "/home/hatch/workspace/makefun-entries/racing-game-neonharbor/screenshots/1-final-lap.jpg",
+   248403
+  ],
+  [
+   "/home/hatch/workspace/makefun-entries/racing-game-neonharbor/screenshots/2-grid.jpg",
+   247441
+  ],
+  [
+   "/home/hatch/workspace/makefun-entries/racing-game-neonharbor/screenshots/3-duel.jpg",
+   231895
+  ],
+  [
+   "/home/hatch/workspace/makefun-entries/racing-game-neonharbor/screenshots/4-finish.jpg",
+   240286
+  ]
+ ]
+}

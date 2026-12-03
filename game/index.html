@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEON HARBOR GP — 8 cars · 3 laps · 4 crane gates</title>
+<link rel="stylesheet" href="css/hud.css">
+<script src="vendor/three.min.js"></script>
+</head>
+<body>
+<div id="game"></div>
+
+<div id="hud">
+  <div id="hud-banner">FINAL LAP!</div>
+  <div id="hud-countdown"></div>
+  <div id="hud-floatgap"></div>
+
+  <div class="hud-col" id="col-left">
+    <div class="panel" id="panel-title">
+      <div class="title">NEON HARBOR GP <span id="hud-lap">LAP 1/3</span></div>
+      <div class="winlose">WIN finish P1 after 3 laps · LOSE finish below P4</div>
+      <div class="clock">RACE <span id="hud-clock">0:00</span></div>
+    </div>
+
+    <div class="panel" id="panel-goals">
+      <div id="hud-goals"></div>
+    </div>
+
+    <div class="panel" id="panel-gatecall">
+      <div class="panel-head yellow">GATE CALL</div>
+      <div id="gc-lines"></div>
+      <div class="panel-sep"></div>
+      <div class="panel-head yellow">INCIDENT LOG</div>
+      <div id="hud-log"></div>
+    </div>
+
+    <div class="panel panel-bottom" id="panel-speed">
+      <div id="hud-pos">P8<span class="of">/8</span></div>
+      <div id="hud-gap">GAP +0.0s TO P7</div>
+      <div id="hud-speed">0<span class="unit"> km/h</span></div>
+      <div id="hud-lastbest">LAST — · BEST —</div>
+      <div class="tyre-row"><span id="hud-tyre-label">TYRES MEDIUM</span><div class="tyre-bar"><div id="hud-tyre"></div></div></div>
+    </div>
+  </div>
+
+  <div class="hud-col" id="col-right">
+    <div class="panel" id="panel-forecast">
+      <div class="panel-head magenta">CRANE GATE FORECAST</div>
+      <div id="fc-head">GATE 3 OPENS IN 7s</div>
+      <div id="fc-detail">SHORTCUT −2.1s · GATE CLOSES 12s AFTER</div>
+    </div>
+
+    <div class="panel" id="panel-rival">
+      <div class="panel-head magenta">RIVAL WATCH</div>
+      <div id="rv-name">VOLKOV · +0.6s · P1</div>
+      <div id="rv-intent">INTENDS: dive for Gate 3 shortcut</div>
+      <div id="rv-counter">COUNTER: block the gate mouth, force the long way</div>
+    </div>
+
+    <div class="panel" id="panel-standings">
+      <div class="panel-head cyan">STANDINGS</div>
+      <div id="hud-standings"></div>
+    </div>
+
+    <div class="panel panel-bottom" id="panel-map">
+      <canvas id="minimap" width="296" height="110"></canvas>
+      <div class="panel-sep"></div>
+      <div class="scale-strip">8 CARS · 3 LAPS · 9 CORNERS · 4 CRANE GATES · 2 SHORTCUTS</div>
+      <div class="panel-sep"></div>
+      <div class="controls">WASD / ARROWS drive · SPACE drift · 1/2/3 tyre upgrade · C camera · R restart · hold mouse to steer</div>
+    </div>
+  </div>
+
+  <div class="panel" id="hud-results"></div>
+</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
